@@ -35,6 +35,8 @@ Notable changes to BondFoundry. The format follows
 
 ### Fixed
 
+- FIX load_sessions empty file and missing key errors (#192).
+
 - `bondfoundry_finos.badges.render_badge` now XML-escapes `label` and `value` before
   inserting them into the SVG template (keeping width calculations based on the unescaped
   text), so characters like `&`, `<`, and `>` produce well-formed SVGs (#189).
